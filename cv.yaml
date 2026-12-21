@@ -1,20 +1,20 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 # Fictional example: replace every sample detail with your own information.
 cv:
-  name: Your Name
-  location: City, Country
-  email: student@example.com
+  name: Trinh Bui Quang Minh
+  location: Hanoi, Vietnam
+  email: quangminh060609@gmail.com
   # Optional: add your own international phone number.
-  # phone: "+1 202-555-0100"
+  phone: +84 393-890-848
   sections:
     profile:
       - "Engineering student interested in embedded systems and automation, with experience building hardware prototypes and writing software."
     education:
-      - institution: Example School
-        area: Specialized Programme in Physics
-        start_date: 2023-09
-        end_date: 2026-06
-        location: City, Country
+      - institution: Hanoi - Amsterdam High School for the Gifted
+        area: Specialized Programme in Mathematics
+        start_date: 2024-09
+        end_date: 2027-06
+        location: Hanoi, Vietnam
         highlights:
           - "**Academic results:** Add your GPA and grading scale."
           - "**Relevant coursework:** Physics, mathematics, and computer science."
