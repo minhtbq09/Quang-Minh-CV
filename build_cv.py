@@ -1,6 +1,7 @@
 """Build the PDF with centered highlight text and inline bullet markers."""
 from pathlib import Path
 import subprocess
+import re
 
 from rendercv.renderer.pdf_png import get_typst_compiler
 
@@ -13,20 +14,33 @@ subprocess.run([
 ], check=True)
 typ, = output.glob("*.typ")
 content = typ.read_text(encoding="utf-8")
+# Keep only the heading in the date grid. Render the list below both columns.
+entry = re.compile(
+    r"(?P<head>^#(?:regular|education)-entry\(\n  \[.*?)(?P<items>\n    - .*?)"
+    r"(?P<date>\n  \],\n  \[.*?^\),?)", re.M | re.S
+)
+
+
+def full_width(match):
+    return match["head"] + match["date"] + "\n\n" + match["items"].strip().replace("\n    - ", "\n- ")
+
+
+content = entry.sub(full_width, content)
 rules = """
 #show list: it => block(breakable: true, {
   set align(center)
-  let gap = 4.2pt
+  let gap = 5pt
   for item in it.children {
-    block(above: gap, below: 3pt)[•#h(0.4em)#item.body]
+    block(width: 100%, above: gap, below: 4pt)[#align(center)[•#h(0.4em)#item.body]]
   }
+  v(4pt)
 })
 """
 header = "\n= "
 if header not in content:
     raise ValueError("Missing CV header")
 content = content.replace(header, rules + header, 1)
-content = content.replace("== Technical Projects", rules.replace("4.2pt", "7pt") + "== Technical Projects")
+content = content.replace("== Technical Projects", rules.replace("5pt", "6pt") + "== Technical Projects")
 
 for section in ("Technical Skills", "Coursera Certifications (2026)", "Additional"):
     title = "== " + section
