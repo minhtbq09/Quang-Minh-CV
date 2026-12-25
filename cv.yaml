@@ -1,103 +1,168 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
-# Fictional example: replace every sample detail with your own information.
 cv:
   name: Trinh Bui Quang Minh
   location: Hanoi, Vietnam
   email: quangminh060609@gmail.com
-  # Optional: add your own international phone number.
-  phone: +84 393-890-848
+  phone: "+84 393 890 848"
   sections:
-    profile:
-      - "Engineering student interested in embedded systems and automation, with experience building hardware prototypes and writing software."
-    education:
-      - institution: Hanoi - Amsterdam High School for the Gifted
-        area: Specialized Programme in Mathematics
-        start_date: 2024-09
-        end_date: 2027-06
+    Profile:
+      - Specialised mathematics student aiming to study computer science, combining olympiad problem-solving with hands-on work in data analysis and embedded prototyping.
+
+    Education:
+      - institution: Hanoi – Amsterdam High School for the Gifted
+        area: Specialised Mathematics Class
         location: Hanoi, Vietnam
+        date: Aug 2024 – May 2027 (expected)
         highlights:
-          - "**Academic results:** Add your GPA and grading scale."
-          - "**Relevant coursework:** Physics, mathematics, and computer science."
-    honors_and_awards:
-      - name: First Prize, Example Science Competition
-        date: 2025
+          - "**GPA:** 9.2/10 (Grade 10), 9.4/10 (Grade 11), 9.6/10 (Grade 12, Semester 1)"
+          - "**Standardised tests:** SAT 1590 (1600 superscore) and IELTS Academic 7.0"
+
+    Honours and Awards:
+      - name: "**First Prize** — Vietnam Mathematical Society Olympiad for University and High School Students (National)"
+        date: Mar 2025
         highlights:
-          - "Describe the competition level, selection criteria, or verified ranking."
-      - name: Example Academic Scholarship
-        date: 2024
+          - One of 33 first-prize winners among 430 contestants from 40 schools (top 8%) on geometry and combinatorics papers.
+      - name: "**Gold Medal** — Innoverse Invention & Innovation Expo (International)"
+        date: Aug 2026
         highlights:
-          - "Name the awarding organization and explain the basis for selection."
-    engineering_projects:
-      - name: Environmental Monitoring Device (Independent Project)
-        date: 2025
+          - Awarded in Georgia, USA, to the five-member VocaBus AI team. The project was one of 184 accepted from 530+ submissions across 38 countries.
+      - name: "**Third Prize (twice)** — Hanoi City Mathematics Olympiad, Grade 12 level (City)"
+        date: Sep 2025, Sep 2026
         highlights:
-          - "Built a microcontroller-based prototype to record temperature and humidity."
-          - "Wrote firmware to read sensor data and tested the prototype under different conditions."
-          - "**Project link:** [Project documentation](https://example.com/project)"
-      - name: Data Analysis Script (Independent Project)
-        date: 2024
+          - Placed in the top 25 of about 180 contestants in Grade 11, competing one year above grade level (2025), and the top 35 of 173 (2026).
+          - Competed in Table B, the gifted-school division used to select Hanoi’s national VMO team. Previously won Second Prize at Grade 9 level (Mar 2024).
+      - name: "**Consolation Prize** — VNU Hanoi High School Olympiad in Mathematics (National)"
+        date: Jan 2026
         highlights:
-          - "Created a Python script to process experimental measurements and visualize results."
-          - "Replace these examples with the tools, methods, and outcomes of your own projects."
-    leadership_and_community_engagement:
-      - company: Example Science Club
-        position: Workshop Organizer
-        location: City, Country
-        date: 2025
+          - Solved three of five problems on a 180-minute proof-based paper. VNU University of Science hosted the invitational for 90+ gifted high schools, with 5–10 students per school.
+      - name: "**Consolation Prize** — VIASM Summer Challenge, VIASM Summer School for Gifted Students (Regional)"
+        date: Jul 2025
         highlights:
-          - "Organized introductory electronics workshops and helped participants build simple circuits."
-          - "Add verified details such as participant numbers, frequency, or your specific responsibilities."
-    extracurricular_activities:
-      - company: Example Robotics Club
-        position: Member
-        start_date: 2024
-        end_date: 2025
+          - Selected for a 10-day residential camp for specialised mathematics students from Northern and Central Vietnam.
+          - Completed two 180-minute VMO-style proof papers covering algebra, number theory, geometry, and combinatorics.
+      - name: "**Aluminium Compass, Advanced Level** — 12th Iranian Geometry Olympiad (International)"
+        date: Oct 2025
         highlights:
-          - "Collaborated on a small robotics project and documented testing results."
-    technical_skills:
+          - Scored 24/40 and fully solved three of five proof problems in the Vietnam round, which had 346 candidates.
+
+    Research Experience:
+      - name: Analysis of Education Data in Vietnam (2002–2023) and Student Enrollment Projections to 2030
+        date: Jul – Nov 2026
+        summary: "Co-author (2nd of 3) · *VNU Journal of Science: Education Research* (peer-reviewed), Vol. 42, No. 4, Dec 2026 · [doi.org/10.25073/2588-1159/vnuer.5597](https://doi.org/10.25073/2588-1159/vnuer.5597)"
+        highlights:
+          - Sourced and cleaned 22 years of primary through upper-secondary enrolment data from Vietnam’s General Statistics Office.
+          - Built Python models using linear regression and Prophet to project provincial enrolment through 2030.
+          - Compared MAE, MSE, RMSE and R². Prophet produced more accurate forecasts and was selected for the 2030 projections.
+          - Used K-means and the elbow method to group 64 provinces into three clusters, with Hanoi and Ho Chi Minh City forming their own cluster.
+
+    Technical Projects:
+      - name: AlgoMath Vietnam — Bringing Olympiad Thinking into Computer Science
+        date: Jun 2026 – Present
+        summary: "Founder, independent project · Next.js, React, TypeScript, Tailwind CSS, MDX, KaTeX, Python\n[minhtbq09.github.io/algomath-vietnam/en](https://minhtbq09.github.io/algomath-vietnam/en/) · [github.com/minhtbq09/algomath-vietnam](https://github.com/minhtbq09/algomath-vietnam)"
+        highlights:
+          - Designed a free Vietnamese–English course with 20 lessons in five chapters connecting olympiad mathematics to algorithms.
+          - Wrote all 20 lessons with worked Python examples and 60 exercises, and directed development of 10 interactive simulations.
+          - Led three workshops for 50 students and revised five lessons using feedback from 20 learners.
+      - name: VocaBus AI — Voice Assistant for Bus Route Guidance for Older Adults
+        date: Mar – Oct 2026
+        summary: Five-member team · ESP32-S3, INMP441, MAX98357A, SSD1306 OLED · Cloud speech-to-text and text-to-speech
+        highlights:
+          - Assembled an ESP32-S3 with an INMP441 I²S microphone, MAX98357A amplifier, speaker, SSD1306 I²C OLED display, and a 4×AAA battery pack.
+          - Built a cloud route lookup that filters filler words, extracts the destination, and matches it against a bus-route database.
+          - Field-tested with 20 adults aged 60–80. Recognition accuracy reached 95% in quiet settings and 80% at a bus station, with response times of 1.5–3.5 seconds and a 4.8/5 ease-of-use rating.
+          - Won a Gold Medal at Innoverse 2026 in the USA.
+
+    Experience:
+      - company: YooTek Holdings JSC
+        position: Data Analysis & Algorithm Intern
+        location: Hanoi, Vietnam
+        date: Jun – Aug 2026
+        highlights:
+          - Cleaned and validated company datasets in Excel and Python, correcting missing, duplicate, and inconsistent values.
+          - Produced statistical summaries, charts, and reports that supported staff decisions.
+          - Broke practical problems into inputs, constraints, and steps, then applied search, sorting, and classification methods.
+
+    Technical Skills:
       - label: Programming
-        details: "Python, C++ (examples; list only languages you use)."
-      - label: Electronics and Hardware
-        details: "Circuit assembly, soldering, hardware debugging (examples)."
-      - label: Software and Engineering Tools
-        details: "Linux, Git, Arduino IDE (examples; name your actual tools)."
-      - label: Technical Interests
-        details: "Robotics, automation, embedded systems, and hardware–software integration."
+        details: Python, MATLAB, C++, HTML, LaTeX
+      - label: Data & Tools
+        details: scikit-learn, Prophet, Google Colab, Excel
+      - label: Mathematics
+        details: Geometry, number theory, calculus and limits
+
+    Coursera Certifications (2026):
+      - label: UC Irvine
+        details: Introduction to IoT and Embedded Systems
+      - label: Vanderbilt University
+        details: Mastering Programming with MATLAB
+      - label: University of Michigan
+        details: Programming for Everybody (Python)
+
+    Community & Activities:
+      - name: Founding-Cohort Member — Hybrid Training Team Hanoi – Amsterdam (HTTA)
+        date: Jun 2026 – Present
+        highlights:
+          - Train with a student club that organises strength training, running, mixed workouts and fitness events.
+      - name: Volunteer — National Institute of Hematology and Blood Transfusion Charity Drive
+        date: Jul 2026
+        highlights:
+          - Co-delivered 100 gift packages to children receiving treatment in Hanoi. Received a thank-you letter from the institute’s director.
+
+    Additional:
+      - label: Languages
+        details: Vietnamese (native), English (IELTS 7.0), Chinese (beginner)
+      - label: Interests
+        details: Football, basketball, music, reading
+
 design:
-  theme: engineeringclassic
+  theme: opal
   page:
+    size: a4
     show_top_note: false
-    top_margin: 0.5in
-    bottom_margin: 0.5in
-    left_margin: 0.55in
-    right_margin: 0.55in
+    show_footer: true
+    top_margin: 0.58in
+    bottom_margin: 0.57in
+    left_margin: 0.63in
+    right_margin: 0.63in
   typography:
-    font_family: Arial
-    alignment: left
-    line_spacing: 0.65em
+    line_spacing: 0.53em
     font_size:
-      body: 10pt
-      name: 30pt
-      section_titles: 1.4em
+      name: 25pt
+      section_titles: 13pt
+    bold:
+      section_titles: true
+    small_caps:
+      section_titles: false
+  colors:
+    name: "#153451"
+    connections: "#153451"
+    section_titles: "#153451"
+    links: "#153451"
+    footer: "#536779"
   header:
     alignment: center
-    space_below_name: 0.4cm
-    space_below_connections: 0.4cm
+    space_below_name: 0.24cm
+    space_below_connections: 0.38cm
     connections:
       phone_number_format: international
+      show_icons: false
+      separator: "|"
   section_titles:
-    space_above: 0.45cm
+    type: with_full_line
+    line_thickness: 0.6pt
+    space_above: 0.40cm
     space_below: 0.25cm
   sections:
-    space_between_regular_entries: 1em
+    space_between_regular_entries: 0.78em
+    space_between_text_based_entries: 0.45em
+    allow_page_break: true
   entries:
-    date_and_location_width: 4.15cm
+    date_and_location_width: 3.8cm
     allow_page_break: false
-    highlights:
-      space_above: 0.1cm
-      space_between_items: 0.12cm
   templates:
+    normal_entry:
+      date_and_location_column: "**DATE**"
     education_entry:
-      main_column: "**INSTITUTION**\n*AREA* -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: "**DATE**"
     experience_entry:
-      main_column: "**POSITION, COMPANY** -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: "**DATE**"
