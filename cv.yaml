@@ -125,7 +125,8 @@ design:
     left_margin: 0.63in
     right_margin: 0.63in
   typography:
-    line_spacing: 0.53em
+    alignment: left
+    line_spacing: 0.56em
     font_size:
       name: 25pt
       section_titles: 13pt

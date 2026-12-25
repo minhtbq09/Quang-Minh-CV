@@ -1,4 +1,4 @@
-"""Build the PDF with centered highlight text and inline bullet markers."""
+"""Build the PDF with full-width highlights and hanging bullet indents."""
 from pathlib import Path
 import subprocess
 import re
@@ -27,20 +27,16 @@ def full_width(match):
 
 content = entry.sub(full_width, content)
 rules = """
-#show list: it => block(breakable: true, {
-  set align(center)
-  let gap = 5pt
+#show list: it => block(width: 100%, breakable: true, {
   for item in it.children {
-    block(width: 100%, above: gap, below: 4pt)[#align(center)[•#h(0.4em)#item.body]]
+    block(above: 5pt, below: 4pt, grid(
+      columns: (auto, 1fr), gutter: 0.45em, [•], item.body
+    ))
   }
   v(4pt)
 })
 """
-header = "\n= "
-if header not in content:
-    raise ValueError("Missing CV header")
-content = content.replace(header, rules + header, 1)
-content = content.replace("== Technical Projects", rules.replace("5pt", "6pt") + "== Technical Projects")
+content = content.replace("\n= ", rules + "\n= ", 1)
 
 for section in ("Technical Skills", "Coursera Certifications (2026)", "Additional"):
     title = "== " + section
