@@ -38,3 +38,34 @@ jobs:
           path: build/*.pdf
           if-no-files-found: error
           retention-days: 7
+
+  release:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: cv-release
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: Trinh_Bui_Quang_Minh_CV
+      - name: Publish the PDF from the current main commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          head_sha=$(gh api "repos/$GH_REPO/commits/main" --jq .sha)
+          if [[ "$head_sha" != "$GITHUB_SHA" ]]; then
+            echo "Skipping an older build because main has advanced."
+            exit 0
+          fi
+          tag="cv-${GITHUB_SHA::12}"
+          pdf="Trinh_Bui_Quang_Minh_CV.pdf"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "$pdf" --clobber
+          else
+            gh release create "$tag" "$pdf" --target "$GITHUB_SHA" \
+              --title "Trinh Bui Quang Minh — CV" --latest \
+              --notes "Built from commit $GITHUB_SHA."
+          fi
