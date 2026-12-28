@@ -3,6 +3,7 @@ cv:
   name: Trinh Bui Quang Minh
   location: Hanoi, Vietnam
   email: quangminh060609@gmail.com
+  website: https://minhtbq09.github.io/
   phone: "+84 393 890 848"
   sections:
     Profile:
@@ -27,10 +28,10 @@ cv:
           - Led three workshops for 50 students and revised five lessons using feedback from 20 participants.
       - name: VocaBus AI — Voice Assistant for Older Bus Passengers
         date: Mar – Oct 2026
-        summary: Innoverse 2026 Gold Medal | INMP441, MAX98357A, SSD1306 OLED | Cloud speech services
+        summary: "Innoverse 2026 Gold Medal | Cloud speech services | [github.com/minhtbq09/vocabus-ai](https://github.com/minhtbq09/vocabus-ai)"
         highlights:
           - Programmed a route finder that removes filler words, extracts spoken destinations and matches them to a bus route database.
-          - Assembled an ESP32-S3 prototype with a microphone, amplifier, speaker and OLED display.
+          - Assembled an ESP32-S3 prototype with an INMP441 microphone, MAX98357A amplifier, speaker and SSD1306 OLED display.
           - Field-tested the device with 20 adults aged 60–80 as part of a five-person team. Recognition accuracy reached 95% in quiet settings and 80% at a bus station.
           - Recorded response times of 1.5–3.5 seconds and an average ease-of-use rating of 4.8/5.
 
