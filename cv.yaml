@@ -115,8 +115,8 @@ cv:
       - name: Selected participant, VIASM Summer School in Mathematics 2025, Bac Ninh
         date: Jul 2025
         highlights:
-          - Selected for a fully funded 10-day programme covering geometry, number theory, algebra, combinatorics, and calculus
-    
+          - Studied geometry, number theory, algebra, combinatorics and calculus on a fully funded 10-day programme.
+
     Additional:
       - label: Languages
         details: Vietnamese (native), English (IELTS 7.0), Chinese (beginner)
@@ -147,10 +147,10 @@ design:
     connections:
       phone_number_format: international
   section_titles:
-    space_above: 0.45cm
-    space_below: 0.25cm
+    space_above: 0.34cm
+    space_below: 0.19cm
   sections:
-    space_between_regular_entries: 1em
+    space_between_regular_entries: 0.85em
   entries:
     date_and_location_width: 4.15cm
     allow_page_break: false
